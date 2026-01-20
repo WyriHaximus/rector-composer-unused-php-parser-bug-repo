@@ -1,0 +1,29 @@
+{
+    "require": {
+        "php": "^8.4",
+        "icanhazstring/composer-unused": "^0.9.5",
+        "phpstan/phpstan": "^2.1.34",
+        "rector/rector": "2.3.2"
+    },
+    "autoload": {
+        "psr-4": {
+            "WyriHaximus\\TestUtilities\\": "src/"
+        }
+    },
+    "config": {
+        "allow-plugins": {
+            "composer-unused/composer-unused-plugin": true,
+            "composer/package-versions-deprecated": true,
+            "dealerdirect/phpcodesniffer-composer-installer": true,
+            "ergebnis/composer-normalize": true,
+            "icanhazstring/composer-unused": true,
+            "infection/extension-installer": true,
+            "phpstan/extension-installer": true,
+            "wyrihaximus/makefiles": true
+        },
+        "platform": {
+            "php": "8.4.13"
+        },
+        "sort-packages": true
+    }
+}
